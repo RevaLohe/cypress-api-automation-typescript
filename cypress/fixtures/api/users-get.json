@@ -1,0 +1,22 @@
+{
+  "testCases": [
+    {
+      "title": "should return 200 and correct user for id=1",
+      "userId": 1,
+      "expectedStatus": 200,
+      "expected": {
+        "id": 1,
+        "emailContains": "@"
+      }
+    },
+    {
+      "title": "should return 200 and correct user for id=2",
+      "userId": 2,
+      "expectedStatus": 200,
+      "expected": {
+        "id": 2,
+        "emailContains": "@"
+      }
+    }
+  ]
+}
